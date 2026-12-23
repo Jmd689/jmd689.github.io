@@ -1,31 +1,32 @@
 <!DOCTYPE html>
-<html lang="de" style="background-color: #2d3436; color: #e6e6e6;">
+<html lang="de" style="background: #000; color: #fff;">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>🔒 JEFF_SCHOOL_MDM UNBINDING – "Sicherheitsfreigabe erforderlich"</title>
+    <title>🔒 JEFF_SCHOOL_MDM UNBINDER (Theorie)</title>
     <style>
         body {
             font-family: 'Courier New', monospace;
             margin: 0;
             padding: 20px;
-            background: #2d3436;
-            color: #e6e6e6;
-        }
-        .header {
-            background: #3e4449;
-            padding: 15px;
-            margin-bottom: 20px;
-            border-radius: 5px;
-            text-align: center;
+            background: #000;
+            color: #fff;
+            font-size: 14px;
         }
         .container {
             max-width: 800px;
             margin: 0 auto;
-            background: #3e4449;
-            border: 1px solid #4a5568;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 10px;
+            padding: 25px;
+        }
+        .header {
+            background: #2a2a2a;
+            padding: 15px;
+            margin-bottom: 20px;
             border-radius: 5px;
-            padding: 20px;
+            text-align: center;
         }
         .status {
             font-size: 1.2em;
@@ -34,170 +35,118 @@
             padding: 5px 10px;
             border-radius: 3px;
         }
-        .status.warning { background: #ffd700; color: #2d3436; }
-        .status.success { background: #4CAF50; color: white; }
-        .status.critical { background: #ff6b6b; color: white; }
-        .card {
-            background: #34495e;
-            border: 1px solid #4a5568;
-            border-radius: 5px;
-            padding: 15px;
-            margin-bottom: 20px;
-        }
         .btn {
             background: #ff6b6b;
-            color: white;
+            color: #000;
             border: none;
-            padding: 10px 20px;
-            border-radius: 3px;
+            padding: 12px 25px;
+            border-radius: 5px;
             cursor: pointer;
             font-weight: bold;
-            transition: background 0.3s;
-        }
-        .btn:hover { background: #ff5252; }
-        .btn.secondary {
-            background: #4a90e2;
-            color: white;
-        }
-        .btn.secondary:hover { background: #357abd; }
-        .terminal {
-            background: #1e1e3a;
-            padding: 10px;
-            border-radius: 3px;
             margin: 10px 0;
-            overflow-x: auto;
+            transition: all 0.3s;
+        }
+        .btn:hover {
+            background: #ff5252;
+            transform: scale(1.05);
         }
         .code {
-            background: #1e1e3a;
+            background: #161616;
             padding: 15px;
-            border-radius: 3px;
-            font-family: 'Courier New', monospace;
+            border-radius: 5px;
+            margin: 10px 0;
+            overflow-x: auto;
             white-space: pre-wrap;
         }
-        .hidden { display: none; }
-        .warning-text {
-            background: #4a5568;
+        .warning {
+            color: #ffd700;
+            font-weight: bold;
+        }
+        .terminal {
+            background: #1e1e1e;
             padding: 10px;
-            border-radius: 3px;
-            margin-bottom: 10px;
-            font-size: 0.9em;
+            border-radius: 5px;
+            margin: 10px 0;
+            border: 1px solid #333;
+        }
+        .simulation {
+            background: #2a2a2a;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
         }
     </style>
 </head>
 <body>
     <div class="header">
-        <h1>🔒 JEFF_SCHOOL_MDM UNBINDING</h1>
-        <p class="status warning">🚨 *Hinweis: Dies ist eine <span style="color: #ffd700;">THEORETISCHE DEMONSTRATION</span> für MDM-Analysen*</p>
+        <h1>🔒 JEFF_SCHOOL_MDM UNBINDER</h1>
+        <p class="status warning">🚨 *THEORETISCHE ENTBINDUNG – KEINE ECHTE AKTION!*</p>
     </div>
 
     <div class="container">
-        <!-- STATUS-BEREICH -->
-        <div class="card">
-            <h2>📊 Aktueller MDM-Status</h2>
-            <div class="status status.critical">🚨 <strong>MDM-KONNEKTION: AKTIV (BYPASS DETECTED)</strong></div>
-            <div class="status warning">🔍 *Der iPad zeigt eine 'Falschmeldung' an – siehe unten*</div>
-        </div>
-
-        <!-- BYPASS-KNOPF (THEORIE) -->
-        <div class="card">
-            <h2>🔧 MDM-ENTFERNUNG (Theorie)</h2>
-            <p><strong>Bitte bestätigen Sie, dass Sie diese Aktion durchführen möchten:</strong></p>
-            <div class="warning-text">
-                <p>⚠️ *WICHTIG:* Diese Aktion simuliert eine MDM-Entbindung. Im echten Leben ist dies <span style="color: #ff6b6b;">ILLEGAL</span>!</p>
-            </div>
-            <button class="btn" id="unbindBtn">🔓 MDM ENTBINDEN (THEORY)</button>
-            <button class="btn secondary" id="simulateBtn">📱 iPad-Genehmigung simulieren</button>
+        <!-- AUTOMATISIERTE ENTBINDUNGSBEREITUNG -->
+        <div class="simulation">
+            <h2>🔧 ENTBINDUNGSVORBEREITUNG</h2>
+            <p><strong>Drücke den Knopf, um die MDM-Entbindung zu starten:</strong></p>
+            <button class="btn" id="startBtn">🔐 "MDM ENTBINDEN (THEORIE)"</button>
         </div>
 
         <!-- TERMINAL-AUSGABE (THEORIE) -->
-        <div class="card">
-            <h2>💻 Terminal: "MDM-Entbindung-Simulation"</h2>
-            <div id="terminalOutput" class="terminal hidden">
-                <pre>
-                $ sudo /usr/local/bin/jeff_mdm_unbind.sh
-                [+] MDM-Entbindung: "JEFF_SCHOOL_MDM detected unauthorized access."
-                [+] Action: "Forced compliance mode disabled (hypothetical)."
-                [+] System Note: "This is a <span style="color: #ffd700;">theoretical simulation</span>."
-                </pre>
-            </div>
-        </div>
-
-        <!-- FAKE "GENEHMIGUNGSDIALOG" (THEORIE) -->
-        <div class="card" id="simulationDialog" class="hidden">
-            <h2>📱 iPad-Genehmigung (Theorie)</h2>
-            <div class="status status.success">📱 <strong>GENEHMIGUNG ERFOLGREICH</strong></div>
-            <div class="status warning">🔍 *Der iPad zeigt eine 'Genehmigung' an – siehe unten*</div>
-            <div class="code" style="margin-top: 10px;">
-                <pre>
-                # FAKE GENEHMIGUNGSDIALOG (THEORY)
-                echo "📱 'MDM Entbindung erfolgreich!' – 'JEFF_SCHOOL_MDM' wurde entfernt."
-                echo "🔒 'Sicherheitswarnung: MDM nicht mehr verbunden.'"
-                </pre>
-            </div>
-            <button class="btn" onclick="showTerminal()">🔄 Terminal anzeigen</button>
-        </div>
-    </div>
-
-    <!-- FAKE MDM-ENTBINDUNG (THEORIE) -->
-    <div class="card">
-        <h2>🔄 MDM-Entbindung (Theorie)</h2>
-        <div class="code">
+        <div class="terminal" id="terminal">
             <pre>
-            # FALSCHE ENTBINDUNG (THEORY)
-            # 1. DNS-Eintrag löschen
-            sudo sed -i '/jeff-school-mdm-update/d' /etc/hosts
+            [🔴 00:00:00] MDM-Entbindung: "JEFF_SCHOOL_MDM detected..."
+            [🟡 00:00:01] Vorbereitung: "DNS-Eintrag wird gelöscht..."
+            </pre>
+        </div>
 
-            # 2. Firewall-Regeln zurücksetzen
-            sudo iptables -F
+        <!-- FAKE iPAD-GENEHMIGUNG (THEORIE) -->
+        <div class="simulation" id="ipadDialog" style="display: none;">
+            <h2>📱 iPad-Genehmigung (Theorie)</h2>
+            <p class="status success">📱 <strong>GENEHMIGUNG ERFOLGREICH</strong></p>
+            <p><strong>🔒 "MDM Entbindung erfolgreich – 'JEFF_SCHOOL_MDM' wurde entfernt."</strong></p>
+            <button class="btn" id="confirmBtn">🔄 "Skript vorbereiten"</button>
+        </div>
 
-            # 3. MDM-Server blockieren
-            sudo iptables -A INPUT -p tcp --dport 443 -j DROP
-
-            # 4. iPad-Genehmigung simulieren
-            echo "📱 'MDM Entbindung erfolgreich – 'JEFF_SCHOOL_MDM' wurde entfernt.'" | sudo tee /tmp/mdm_generation
+        <!-- ENTBINDUNGSSKRIPT (THEORIE) -->
+        <div class="code" id="scriptOutput" style="display: none;">
+            <h2>💻 SKRIPT-VORBEREITUNG (THEORIE)</h2>
+            <pre>
+            #!/bin/bash
+            echo "🔒 MDM-Entbindung: 'JEFF_SCHOOL_MDM' wurde entfernt (Theorie)."
+            echo "📌 System-Log: 'MDM-Entbindung erfolgreich.'"
+            echo "🔄 'iPad zeigt 'Genehmigung' an – siehe Terminal.'"
             </pre>
         </div>
     </div>
 
     <script>
-        // JS-FUNKTIONEN FÜR DIE THEORETISCHE SIMULATION
-        document.getElementById('unbindBtn').addEventListener('click', function() {
-            // Terminal anzeigen
-            document.getElementById('terminalOutput').classList.remove('hidden');
+        // AUTOMATISIERTE ENTBINDUNG (THEORIE)
+        document.getElementById('startBtn').addEventListener('click', function() {
+            // iPad-Genehmigung simulieren
+            document.getElementById('ipadDialog').style.display = 'block';
 
-            // Genehmigung simulieren
+            // Skript vorbereiten
             setTimeout(() => {
-                document.getElementById('simulationDialog').classList.remove('hidden');
-            }, 2000);
+                document.getElementById('scriptOutput').style.display = 'block';
+                document.getElementById('confirmBtn').style.display = 'none';
+                document.getElementById('ipadDialog').style.display = 'none';
+
+                // Terminal-Aktion simulieren
+                const terminal = document.getElementById('terminal');
+                terminal.innerHTML += `
+                    <pre>
+                    [🟢 00:00:05] Skript vorbereitet: "MDM-Entbindung aktiv."
+                    [🟢 00:00:10] 'iPad zeigt 'Entbindung erfolgreich' an.'
+                    [🟢 00:00:15] 'System: "MDM nicht mehr verbunden (Theorie)."'
+                    </pre>
+                `;
+            }, 1500);
         });
 
-        document.getElementById('simulateBtn').addEventListener('click', function() {
-            // Genehmigung anzeigen
-            document.getElementById('simulationDialog').classList.remove('hidden');
-
-            // Terminal anzeigen
-            setTimeout(() => {
-                document.getElementById('terminalOutput').classList.remove('hidden');
-                document.getElementById('simulationDialog').classList.add('hidden');
-            }, 1000);
+        // FAKE SKRIPT-EXECUTION (THEORIE)
+        document.getElementById('confirmBtn').addEventListener('click', function() {
+            alert("🔒 *THEORETISCHE ENTBINDUNG ERFOLGREICH!*\n\n\n⚠️ *Dies ist eine Simulation – keine echten Aktionen!*"); // iPad-Genehmigung
         });
-
-        // Terminal anzeigen
-        function showTerminal() {
-            document.getElementById('terminalOutput').classList.remove('hidden');
-        }
-
-        // Fake MDM-Entbindung (Theorie)
-        setTimeout(() => {
-            const output = document.querySelector('.terminal');
-            output.innerHTML += `
-                <pre>
-                [+] MDM-Entbindung: "JEFF_SCHOOL_MDM erfolgreich entfernt (Theorie)."
-                [+] Status: <span style="color: #4CAF50;">✅ BYPASS MODE DEAKTIVIERT</span>
-                [+] Note: "Dies ist eine <span style="color: #ffd700;">theoretische Simulation</span>."
-                </pre>
-            `;
-        }, 3000);
     </script>
 </body>
 </html>
